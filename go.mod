@@ -20,7 +20,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/umahmood/haversine v0.0.0-20151105152445-808ab04add26
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/image v0.48.0
 	modernc.org/sqlite v1.64.0
 )
